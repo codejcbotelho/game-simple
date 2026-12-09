@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "source": {
+    "local_path": "../skills",
+    "remote_url": ""
+  },
+  "skills": [
+    "cx-ui-ux",
+    "game-dev-multiplatform",
+    "qa-engineer",
+    "skills-sync",
+    "ui-motion-and-visual-styles"
+  ],
+  "local_only": [],
+  "lock": {
+    "cx-ui-ux": {
+      "sha256": "1bc84085f1950a60ec800a0e62f12e5d81f535ca7d7abc549aace49c98b6c36d",
+      "synced_at": "2026-12-08T21:23:50Z"
+    },
+    "qa-engineer": {
+      "sha256": "4ff5cc503e75307eef948600958d7019cf866d8b47d5253ff138223359c9073a",
+      "synced_at": "2026-12-09T23:20:25Z"
+    },
+    "skills-sync": {
+      "sha256": "3a29e1abdd1464885c771bf5ea84227c407599928ddf0771435677a35fa2f7d9",
+      "synced_at": "2026-12-09T23:20:25Z"
+    },
+    "game-dev-multiplatform": {
+      "sha256": "4c29d97af8121d67f3ec453bae82864846f2515a0d2078c53d74e0020ff29f75",
+      "synced_at": "2026-12-08T02:43:12Z"
+    },
+    "ui-motion-and-visual-styles": {
+      "sha256": "aaa2e5aaf5bf6eb6e7b73b9a8fd4802a903faa02f088ef73a33860072cb708af",
+      "synced_at": "2026-12-08T21:23:51Z"
+    }
+  }
+}

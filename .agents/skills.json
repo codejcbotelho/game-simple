@@ -1,0 +1,14 @@
+{
+  "inherits": [
+    {
+      "path": "../skills/skills.json",
+      "include_only": [
+        "cx-ui-ux",
+        "game-dev-multiplatform",
+        "qa-engineer",
+        "skills-sync",
+        "ui-motion-and-visual-styles"
+      ]
+    }
+  ]
+}
